@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="2048" height="2048" viewBox="0 0 2048 2048"
+     xmlns="http://www.w3.org/2000/svg"
+     xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape">
+  <!-- Synthetic parser fixture. Mixed quotes and line breaks are intentional. -->
+  <g id="ground" inkscape:groupmode="layer" inkscape:label="layer1" transform="translate(0,1024)">
+    <g id="items" inkscape:groupmode="layer" inkscape:label="objects">
+      <rect id="spawn_tank"
+         x="1024"
+         y="-1064"
+         width="7" height="7" transform="matrix(0,1,-1,0,0,0)">
+        <title id="title1">tank</title>
+        <desc id='desc1'>type = vehicle;
+tag = tank;</desc>
+      </rect>
+      <path id="wall_curve"
+         inkscape:label="#wall"
+         d="M 12 13 C 23 5 38 35 56 80 L 92 73">
+        <desc>template = HangarWall;</desc>
+      </path>
+      <path id="wall_arc" d="M 8 4 A 15 15 0 0 1 30 15">
+        <desc>template = HangarWall;</desc>
+      </path>
+      <rect
+         id="rect_plain"
+         x="12"
+         y="18"
+         width="10"
+         height="10" />
+    </g>
+  </g>
+</svg>
