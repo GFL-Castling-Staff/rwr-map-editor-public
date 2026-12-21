@@ -60,3 +60,7 @@ Remove-Item Env:QT_QPA_PLATFORM
 ```
 
 在 Windows 本机用 PowerShell 7 构建桌面程序时，安装 `.[package]` 依赖后运行 `.\packaging_win\build.ps1`。输出位于 `dist`，须保留整个目录。构建脚本不会自动核准对外分发。
+
+## 许可证
+
+本项目源码采用 [MIT 许可证](LICENSE)。游戏和 Mod 资源不随源码提供。第三方组件适用各自的许可，详见 [依赖与分发范围](THIRD_PARTY.md)。

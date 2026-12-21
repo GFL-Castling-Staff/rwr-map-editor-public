@@ -1,11 +1,13 @@
 [build-system]
-requires = ["setuptools>=68"]
+requires = ["setuptools>=77.0.3"]
 build-backend = "setuptools.build_meta"
 
 [project]
 name = "rwrmap"
 version = "0.1.0"
 readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
 description = "Running with Rifles 地图工具链（解析 + 校验 + 烘焙 + 预览）"
 requires-python = ">=3.12"
 dependencies = [
